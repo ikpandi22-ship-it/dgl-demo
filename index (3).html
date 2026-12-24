@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6528d7" />
+  <meta name="description" content="Giftoria — beautiful gifts and fancy collections for every special moment." />
+  <title>Giftoria — Gifts & Fancy Collections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root{--purple:#6528d7;--purple-dark:#321064;--pink:#ff5ba7;--peach:#ffe2d2;--lav:#ede4ff;--cream:#fff9f2;--ink:#241a35;--muted:#786f83;--line:#eee8f4;--white:#fff;--shadow:0 18px 50px rgba(67,30,111,.12);--radius:24px}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.6}button,input{font:inherit}button{cursor:pointer;border:0}a{text-decoration:none;color:inherit}img{display:block;width:100%;object-fit:cover}.container{width:min(1180px,calc(100% - 40px));margin:auto}.announcement{background:linear-gradient(90deg,#6426d4,#a42fd0,#f052a2);color:white;text-align:center;padding:9px 15px;font-size:12px;font-weight:700;letter-spacing:.3px}.announcement span{opacity:.85;margin-left:12px}.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(16px);border-bottom:1px solid rgba(238,232,244,.8)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:25px;letter-spacing:-1px;color:var(--purple-dark)}.brand-icon{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--pink));display:grid;place-items:center;color:white;font-size:17px;box-shadow:0 8px 18px #a15be455}.brand small{display:block;font-size:9px;letter-spacing:1.5px;color:#9b8da9;font-weight:700;line-height:1;margin-top:-3px}.navlinks{display:flex;gap:30px;align-items:center;font-size:13px;font-weight:700;color:#5e536a}.navlinks a{transition:.2s}.navlinks a:hover{color:var(--pink)}.nav-actions{display:flex;align-items:center;gap:10px}.icon-btn{width:39px;height:39px;border-radius:50%;background:#f7f2fc;color:var(--purple-dark);display:grid;place-items:center;position:relative;transition:.2s}.icon-btn:hover{background:var(--lav);transform:translateY(-2px)}.count{position:absolute;right:-3px;top:-4px;background:var(--pink);color:white;font-size:9px;width:17px;height:17px;border-radius:50%;display:grid;place-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:999px;font-weight:800;font-size:13px;transition:.25s}.btn-primary{background:linear-gradient(110deg,var(--purple),#9148e8);color:white;box-shadow:0 10px 24px #6528d733}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 28px #6528d744}.btn-light{background:white;color:var(--purple);border:1px solid #eee5fa}.btn-light:hover{background:var(--lav)}.mobile-toggle{display:none;background:none;color:var(--purple);font-size:22px}.hero{background:radial-gradient(circle at 78% 35%,#f5dff0 0,transparent 30%),linear-gradient(115deg,#fff9f2 0%,#fff 55%,#f8f0ff 100%);overflow:hidden;position:relative;padding:72px 0 76px}.hero:before{content:"";position:absolute;width:400px;height:400px;border:1px solid #e8d7ff;border-radius:50%;right:-160px;top:-170px}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;background:#f1e8ff;color:var(--purple);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,76px);line-height:1.04;letter-spacing:-2px;margin:21px 0 17px;color:#27183b}.gradient-text{background:linear-gradient(90deg,#6828d7,#ee4f9e);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{font-size:15px;color:var(--muted);max-width:480px;line-height:1.9}.hero-buttons{display:flex;gap:12px;margin:28px 0}.trust{display:flex;gap:20px;flex-wrap:wrap;color:#675c72;font-size:11px;font-weight:700}.trust i{color:#27b68a;margin-right:6px}.hero-art{min-height:440px;position:relative;display:grid;place-items:center}.hero-blob{position:absolute;width:390px;height:390px;background:linear-gradient(145deg,#f6d7ed,#e8dfff);border-radius:48% 52% 61% 39%/44% 42% 58% 56%;transform:rotate(-8deg)}.hero-photo{width:75%;height:390px;object-fit:cover;border-radius:48% 48% 24px 24px;position:relative;box-shadow:0 25px 55px #61319a30;border:9px solid white}.float-card{position:absolute;background:white;padding:12px 16px;border-radius:17px;box-shadow:var(--shadow);font-size:11px;font-weight:800;z-index:2}.float-card i{color:var(--pink);margin-right:7px}.float-one{left:0;top:70px}.float-two{right:0;bottom:70px}.spark{position:absolute;color:#f2a23a;font-size:26px}.spark.s1{top:38px;right:65px}.spark.s2{bottom:30px;left:45px;color:var(--pink)}.section{padding:82px 0}.section-head{text-align:center;margin:0 auto 35px;max-width:600px}.kicker{color:var(--pink);font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,43px);line-height:1.2;margin:8px 0;color:#2b1b3f}.section-head p{color:var(--muted);font-size:13px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.category-card{border-radius:22px;overflow:hidden;position:relative;height:220px;background:#f4e9ff;isolation:isolate;transition:.3s}.category-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}.category-card img{height:100%;transition:.5s}.category-card:hover img{transform:scale(1.07)}.category-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(30,14,43,.78));z-index:0}.category-info{position:absolute;bottom:17px;left:18px;color:white;z-index:1}.category-info h3{font-size:16px}.category-info p{font-size:10px;opacity:.85}.category-arrow{position:absolute;right:16px;bottom:19px;width:31px;height:31px;border-radius:50%;background:white;color:var(--purple);display:grid;place-items:center;z-index:2}.products-section{background:var(--cream)}.product-tools{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:24px;flex-wrap:wrap}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{padding:9px 15px;border-radius:999px;background:white;border:1px solid var(--line);font-size:11px;font-weight:700;color:#756a80}.filter.active,.filter:hover{background:var(--purple);color:white;border-color:var(--purple)}.searchbox{display:flex;align-items:center;gap:9px;background:white;border:1px solid var(--line);padding:9px 14px;border-radius:999px;color:#95899f}.searchbox input{border:0;outline:0;width:150px;font-size:11px}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.product-card{background:white;border-radius:19px;padding:10px;position:relative;transition:.25s;border:1px solid #f0eaf5}.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.product-image{height:220px;border-radius:14px;overflow:hidden;position:relative;background:#f4edf9}.product-image img{height:100%;transition:.45s}.product-card:hover .product-image img{transform:scale(1.06)}.badge{position:absolute;top:11px;left:11px;background:#ff5ba7;color:white;border-radius:999px;padding:5px 9px;font-size:9px;font-weight:800}.wish{position:absolute;right:10px;top:10px;width:31px;height:31px;border-radius:50%;background:white;color:#9a8ca5;display:grid;place-items:center;box-shadow:0 4px 12px #32106418}.wish.active{color:#f04c91}.product-info{padding:13px 5px 5px}.product-info small{color:#a093aa;font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.product-info h3{font-size:13px;margin:4px 0 6px}.price{font-weight:800;color:var(--purple);font-size:15px}.old-price{font-size:10px;color:#aaa;text-decoration:line-through;margin-left:6px;font-weight:500}.product-actions{display:flex;gap:7px;margin-top:11px}.product-actions button{flex:1;padding:9px 6px;border-radius:9px;font-size:10px;font-weight:800}.details-btn{background:#f5effc;color:var(--purple)}.order-btn{background:#20b96b;color:white}.occasion-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.occasion{border-radius:22px;padding:25px 20px;min-height:190px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}.occasion h3{font-family:'Playfair Display',serif;font-size:22px;position:relative;z-index:1}.occasion p{font-size:11px;position:relative;z-index:1;opacity:.8}.occasion i{position:absolute;right:20px;top:20px;font-size:55px;opacity:.25}.o1{background:#ffe0ec;color:#9b2861}.o2{background:#e9e0ff;color:#5726a5}.o3{background:#ffead8;color:#9c552b}.o4{background:#dff5ed;color:#24795c}.benefits{background:#fbf7ff}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.benefit{background:white;border:1px solid #f0eaf5;border-radius:18px;padding:23px;display:flex;gap:15px;align-items:flex-start}.benefit-icon{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;font-size:19px;flex-shrink:0}.benefit h3{font-size:13px;margin:2px 0 4px}.benefit p{font-size:11px;color:var(--muted)}.promo{padding:0 0 80px}.promo-box{border-radius:28px;padding:48px 55px;background:linear-gradient(110deg,#5520b8,#8a3ed5 55%,#ee5b9d);color:white;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:25px}.promo-box:after{content:"🎁";position:absolute;right:20%;font-size:140px;opacity:.16;transform:rotate(15deg)}.promo-box h2{font-family:'Playfair Display',serif;font-size:35px;line-height:1.2;max-width:480px}.promo-box p{font-size:12px;opacity:.85;margin:10px 0 20px}.promo-box .btn{background:white;color:var(--purple);position:relative;z-index:1}.testimonials{background:#fff9f2}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review{background:white;border:1px solid #f1e9f2;border-radius:20px;padding:23px}.stars{color:#f4ad39;font-size:12px;letter-spacing:2px}.review p{font-size:12px;color:#71667b;margin:13px 0 18px;line-height:1.8}.review-user{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:800}.avatar{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:var(--lav);color:var(--purple)}.gallery-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.gallery-grid img{height:150px;border-radius:15px;transition:.3s}.gallery-grid img:hover{transform:scale(1.03)}.contact{background:#fbf7ff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.contact-copy h2{font-family:'Playfair Display',serif;font-size:40px;line-height:1.15;margin:10px 0}.contact-copy>p{color:var(--muted);font-size:13px;margin-bottom:23px}.contact-line{display:flex;gap:12px;align-items:center;margin:15px 0;font-size:12px;font-weight:700}.contact-line i{width:38px;height:38px;border-radius:12px;background:white;color:var(--purple);display:grid;place-items:center}.contact-card{background:white;border-radius:24px;padding:28px;box-shadow:var(--shadow)}.contact-card h3{font-size:17px;margin-bottom:15px}.field{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:11px;margin:6px 0 10px;outline:none;font-size:12px}.field:focus{border-color:#a77be7}.contact-card textarea{height:90px;resize:vertical}.map-placeholder{height:100px;border-radius:12px;background:linear-gradient(135deg,#f1e7ff,#ffe8f0);display:grid;place-items:center;color:#75549d;font-size:12px;font-weight:700;margin-top:12px}.footer{background:#24113e;color:#eee4ff;padding:55px 0 20px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:35px;padding-bottom:35px}.footer .brand{color:white}.footer p{font-size:11px;color:#b9a9cb;max-width:260px;margin-top:14px}.footer h4{font-size:12px;color:white;margin-bottom:14px}.footer-links{display:grid;gap:9px;font-size:11px;color:#b9a9cb}.footer-links a:hover{color:#ff8fbe}.socials{display:flex;gap:8px;margin-top:17px}.socials a{width:32px;height:32px;border-radius:50%;background:#40245e;display:grid;place-items:center;font-size:12px}.copyright{border-top:1px solid #49325f;padding-top:17px;text-align:center;font-size:10px;color:#9e8caf}.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:60;width:55px;height:55px;border-radius:50%;background:#20bd69;color:white;display:grid;place-items:center;font-size:26px;box-shadow:0 10px 25px #20bd6955;transition:.2s}.whatsapp-float:hover{transform:translateY(-4px) scale(1.04)}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,100px);background:#2b1741;color:white;padding:12px 20px;border-radius:999px;font-size:12px;z-index:100;transition:.3s;box-shadow:var(--shadow)}.toast.show{transform:translate(-50%,0)}.modal{position:fixed;inset:0;background:#1e1038a8;display:none;place-items:center;padding:20px;z-index:90}.modal.show{display:grid}.modal-card{background:white;border-radius:22px;max-width:650px;width:100%;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px;position:relative}.modal-card img{height:270px;border-radius:14px}.modal-close{position:absolute;right:12px;top:10px;background:#f4eff9;width:32px;height:32px;border-radius:50%;color:var(--purple)}.modal-card h3{font-family:'Playfair Display',serif;font-size:25px;margin:25px 0 8px}.modal-card p{font-size:12px;color:var(--muted);margin:10px 0 17px}
+    @media(max-width:950px){.navlinks{gap:16px}.category-grid,.product-grid{grid-template-columns:repeat(2,1fr)}.occasion-grid{grid-template-columns:repeat(2,1fr)}.hero-grid{gap:20px}.hero-photo{height:340px}.hero-art{min-height:390px}.benefit-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){.container{width:min(100% - 28px,540px)}.nav{height:67px}.brand{font-size:21px}.navlinks{display:none;position:absolute;left:14px;right:14px;top:67px;background:white;border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:var(--shadow);flex-direction:column;align-items:flex-start;gap:16px}.navlinks.open{display:flex}.mobile-toggle{display:block}.nav-actions .icon-btn:first-child{display:none}.nav-actions .btn{display:none}.hero{padding:48px 0 35px}.hero-grid{grid-template-columns:1fr;text-align:center}.hero-copy{margin:auto}.hero-buttons,.trust{justify-content:center}.hero h1{font-size:53px}.hero-art{min-height:330px}.hero-blob{width:290px;height:290px}.hero-photo{height:300px;width:72%}.float-one{left:0;top:42px}.float-two{right:0;bottom:45px}.section{padding:60px 0}.section-head{margin-bottom:25px}.category-grid{gap:11px}.category-card{height:170px;border-radius:16px}.category-info{left:12px;bottom:12px}.category-info h3{font-size:13px}.category-arrow{right:10px;bottom:12px;width:27px;height:27px}.product-grid{gap:11px}.product-image{height:165px}.product-card{padding:7px;border-radius:15px}.product-info{padding:10px 3px 4px}.product-info h3{font-size:11px}.product-actions{flex-direction:column}.product-actions button{padding:8px}.product-tools{align-items:flex-start}.searchbox{width:100%}.searchbox input{width:100%}.occasion-grid{gap:11px}.occasion{min-height:150px;padding:17px}.occasion h3{font-size:18px}.occasion i{font-size:40px}.benefit-grid{grid-template-columns:1fr}.promo{padding-bottom:60px}.promo-box{padding:32px 25px;display:block}.promo-box h2{font-size:29px}.promo-box:after{right:5%;bottom:0;font-size:90px}.review-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(3,1fr)}.gallery-grid img{height:105px}.contact-grid{grid-template-columns:1fr;gap:25px}.contact-copy h2{font-size:34px}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.footer-grid>div:first-child{grid-column:1/-1}.modal-card{grid-template-columns:1fr;max-width:380px;max-height:90vh;overflow:auto}.modal-card img{height:210px}.modal-card h3{margin:5px 0}.announcement{font-size:10px}.announcement span{display:none}}
+  </style>
+</head>
+<body>
+  <div class="announcement">✨ MAKE EVERY MOMENT SPECIAL WITH GIFTORIA! <span>Thoughtful gifts • Lovely surprises • Happy moments</span></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-icon"><i class="fa-solid fa-gift"></i></span><span>giftoria<small>GIFTS & FANCY COLLECTIONS</small></span></a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search" onclick="document.getElementById('searchInput').focus()"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="icon-btn" aria-label="Wishlist" onclick="showToast('Your favourite items are saved here!')"><i class="fa-regular fa-heart"></i><span class="count" id="wishCount">0</span></button>
+        <button class="icon-btn" aria-label="Cart" onclick="showToast('Your shopping bag is ready for your picks!')"><i class="fa-solid fa-bag-shopping"></i><span class="count" id="cartCount">0</span></button>
+        <a class="btn btn-primary" href="#contact"><i class="fa-brands fa-whatsapp"></i> Let's Talk</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">🎁 SPECIAL GIFTS FOR SPECIAL PEOPLE</span>
+          <h1>Little Gifts,<br><span class="gradient-text">BIG Smiles!</span></h1>
+          <p class="hero-copy">Discover beautiful gifts, trendy accessories and lovely collections that make every celebration unforgettable.</p>
+          <div class="hero-buttons"><a class="btn btn-primary" href="#categories">Explore Collections <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-light" href="#shop">Shop Bestsellers</a></div>
+          <div class="trust"><span><i class="fa-solid fa-circle-check"></i> Unique Collections</span><span><i class="fa-solid fa-circle-check"></i> Affordable Prices</span><span><i class="fa-solid fa-circle-check"></i> Easy WhatsApp Ordering</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-blob"></div>
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=900&q=85" alt="Beautiful wrapped gift boxes">
+          <div class="float-card float-one"><i class="fa-solid fa-heart"></i> Wrapped with love</div>
+          <div class="float-card float-two"><i class="fa-solid fa-star"></i> Gifts for every moment</div>
+          <span class="spark s1">✦</span><span class="spark s2">✧</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head"><span class="kicker">A LITTLE SOMETHING FOR EVERYONE</span><h2>Find Something Special</h2><p>Explore our lovely collections for every occasion.</p></div>
+        <div class="category-grid">
+          <a class="category-card" href="#shop" onclick="setFilter('Birthday Gifts')"><img src="https://images.unsplash.com/photo-1530103862676-de8c9de badf?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=700&q=80'" alt="Birthday gifts"><div class="category-info"><h3>Birthday Gifts 🎂</h3><p>Make their day magical</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <a class="category-card" href="#shop" onclick="setFilter('Soft Toys')"><img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=700&q=80" alt="Soft toys"><div class="category-info"><h3>Soft Toys 🧸</h3><p>Hugs in every size</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <a class="category-card" href="#shop" onclick="setFilter('Fancy Accessories')"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80" alt="Fancy accessories"><div class="category-info"><h3>Fancy Accessories 💎</h3><p>Little details, big style</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <a class="category-card" href="#shop" onclick="setFilter('Gift Hampers')"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80" alt="Gift hampers"><div class="category-info"><h3>Gift Hampers 🎁</h3><p>Beautifully bundled joy</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <a class="category-card" href="#shop" onclick="setFilter('Handbags & Wallets')"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80" alt="Handbags"><div class="category-info"><h3>Handbags & Wallets 👜</h3><p>Everyday style picks</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <a class="category-card" href="#shop" onclick="setFilter('Personalized Gifts')"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=80" alt="Personalized gifts"><div class="category-info"><h3>Personalized Gifts 💝</h3><p>Made extra meaningful</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <a class="category-card" href="#shop" onclick="setFilter('Party Decorations')"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=80" alt="Party decorations"><div class="category-info"><h3>Party Decorations 🎉</h3><p>Bring the party to life</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+          <a class="category-card" href="#shop" onclick="setFilter('Beauty & Accessories')"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="Beauty accessories"><div class="category-info"><h3>Beauty & Accessories ✨</h3><p>Pretty everyday finds</p></div><span class="category-arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="container">
+        <div class="section-head"><span class="kicker">HANDPICKED WITH LOVE</span><h2>Customer Favourite Picks ❤️</h2><p>Little treasures that are sure to make someone smile.</p></div>
+        <div class="product-tools">
+          <div class="filters">
+            <button class="filter active" onclick="setFilter('All')">All Products</button>
+            <button class="filter" onclick="setFilter('Soft Toys')">Soft Toys</button>
+            <button class="filter" onclick="setFilter('Gift Hampers')">Gift Hampers</button>
+            <button class="filter" onclick="setFilter('Fancy Accessories')">Accessories</button>
+          </div>
+          <label class="searchbox"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" placeholder="Search lovely things..." oninput="renderProducts()"></label>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><span class="kicker">MAKE EVERY DAY A CELEBRATION</span><h2>Celebrate Every Special Moment</h2><p>Find the perfect surprise for life's sweetest occasions.</p></div>
+        <div class="occasion-grid">
+          <div class="occasion o1"><i class="fa-solid fa-cake-candles"></i><h3>Birthday Surprises</h3><p>Make their wishes come true.</p></div>
+          <div class="occasion o2"><i class="fa-solid fa-heart"></i><h3>Anniversary Specials</h3><p>Celebrate love in every little way.</p></div>
+          <div class="occasion o3"><i class="fa-solid fa-champagne-glasses"></i><h3>Wedding Gifts</h3><p>Thoughtful gifts for a new beginning.</p></div>
+          <div class="occasion o4"><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Festival Collections</h3><p>Add sparkle to every celebration.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" id="about">
+      <div class="container">
+        <div class="section-head"><span class="kicker">THE GIFTORIA PROMISE</span><h2>Why Choose Giftoria?</h2><p>Because every gift should feel as special as the person receiving it.</p></div>
+        <div class="benefit-grid">
+          <div class="benefit"><span class="benefit-icon" style="background:#ffe6f0;color:#e64f91">🎁</span><div><h3>Unique Gift Collections</h3><p>Discover thoughtful picks for every personality and occasion.</p></div></div>
+          <div class="benefit"><span class="benefit-icon" style="background:#eee5ff;color:#6528d7">💰</span><div><h3>Budget-Friendly Prices</h3><p>Lovely surprises that make gifting joyful and easy.</p></div></div>
+          <div class="benefit"><span class="benefit-icon" style="background:#fff0dc;color:#d58a29">💖</span><div><h3>Quality Products</h3><p>Collections selected to make every moment memorable.</p></div></div>
+          <div class="benefit"><span class="benefit-icon" style="background:#e1f7ee;color:#25a978">📦</span><div><h3>Carefully Packed Gifts</h3><p>Beautiful presentation for that extra-special feeling.</p></div></div>
+          <div class="benefit"><span class="benefit-icon" style="background:#e5f1ff;color:#3887d9">📱</span><div><h3>Easy WhatsApp Ordering</h3><p>Ask about products and place an order in just a few taps.</p></div></div>
+          <div class="benefit"><span class="benefit-icon" style="background:#ffe9e0;color:#e47752">😊</span><div><h3>Friendly Customer Support</h3><p>We're happy to help you find just the right gift.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo"><div class="container"><div class="promo-box"><div><span class="eyebrow" style="background:#ffffff26;color:white">A LITTLE JOY GOES A LONG WAY</span><h2>Make Someone's Day Extra Special!</h2><p>Find the perfect gift for every special moment.</p><a class="btn" href="#shop">Explore Our Collection <i class="fa-solid fa-arrow-right"></i></a></div></div></div></section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head"><span class="kicker">KIND WORDS</span><h2>A Little Customer Love 💕</h2><p>Demo testimonials to show how customer feedback can look.</p></div>
+        <div class="review-grid">
+          <div class="review"><div class="stars">★★★★★</div><p>“Such a lovely collection! I found a beautiful gift and the whole experience felt easy and special.”</p><div class="review-user"><span class="avatar">A</span> Ananya <span style="color:#aaa;font-weight:500">• Happy customer</span></div></div>
+          <div class="review"><div class="stars">★★★★★</div><p>“The gift options are so cute and thoughtfully presented. Perfect for a last-minute surprise!”</p><div class="review-user"><span class="avatar" style="background:#ffe7ef;color:#d94c8d">R</span> Rithika <span style="color:#aaa;font-weight:500">• Happy customer</span></div></div>
+          <div class="review"><div class="stars">★★★★★</div><p>“Loved browsing the collections. There is something for every occasion and every budget.”</p><div class="review-user"><span class="avatar" style="background:#e2f5ed;color:#278a68">K</span> Kavin <span style="color:#aaa;font-weight:500">• Happy customer</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><span class="kicker">A FEW OF OUR FAVOURITES</span><h2>Spread Some Giftoria Love 💕</h2><p>A peek into our colourful world of gifts and happy moments.</p></div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=400&q=80" alt="Wrapped gift">
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=400&q=80" alt="Gift box">
+          <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=400&q=80" alt="Teddy bear">
+          <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=400&q=80" alt="Jewellery">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=400&q=80" alt="Handbag">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=400&q=80" alt="Celebration">
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><span class="kicker">WE'D LOVE TO HEAR FROM YOU</span><h2>Let's Make Your Moments Special!</h2><p>Have a question or looking for the perfect gift? Send us a message and we'll be happy to help.</p>
+          <div class="contact-line"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp: +91 XXXXX XXXXX</span></div>
+          <div class="contact-line"><i class="fa-solid fa-location-dot"></i><span>Shop Address: Your Shop Address, Dindigul</span></div>
+          <div class="contact-line"><i class="fa-regular fa-clock"></i><span>Opening Hours: 10:00 AM – 9:00 PM</span></div>
+        </div>
+        <form class="contact-card" onsubmit="sendContact(event)"><h3>Send us a message ✨</h3><input class="field" id="customerName" placeholder="Your name" required><input class="field" id="customerPhone" placeholder="Your phone number"><textarea class="field" id="customerMessage" placeholder="What are you looking for?" required></textarea><button class="btn btn-primary" type="submit" style="width:100%">Send via WhatsApp <i class="fa-brands fa-whatsapp"></i></button><div class="map-placeholder"><i class="fa-solid fa-map-location-dot"></i>&nbsp; Google Maps location can be added here</div></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="#home"><span class="brand-icon"><i class="fa-solid fa-gift"></i></span><span>giftoria<small style="color:#b9a9cb">GIFTS & FANCY COLLECTIONS</small></span></a><p>Thoughtful gifts, pretty finds and little surprises to make every moment more meaningful.</p><div class="socials"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a></div></div>
+        <div><h4>Explore</h4><div class="footer-links"><a href="#home">Home</a><a href="#shop">Shop All</a><a href="#categories">Categories</a><a href="#about">About Us</a></div></div>
+        <div><h4>Collections</h4><div class="footer-links"><a href="#shop">Birthday Gifts</a><a href="#shop">Soft Toys</a><a href="#shop">Gift Hampers</a><a href="#shop">Fancy Accessories</a></div></div>
+        <div><h4>Get in Touch</h4><div class="footer-links"><span>+91 XXXXX XXXXX</span><span>Your Shop Address, Dindigul</span><span>Open: 10 AM – 9 PM</span><a href="#contact">Contact us →</a></div></div>
+      </div>
+      <div class="copyright">© 2026 Giftoria. All rights reserved. Made with <span style="color:#ff70ae">♥</span> for happy moments.</div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919876543210?text=Hi%20Giftoria!%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <div class="toast" id="toast"></div>
+  <div class="modal" id="productModal" onclick="if(event.target===this)closeModal()"><div class="modal-card" id="modalContent"></div></div>
+
+  <script>
+    // DEMO CONFIG: Replace this number with the shop's WhatsApp number (country code + number, no + or spaces).
+    const WHATSAPP_NUMBER = "919876543210";
+    const products = [
+      {id:1,name:"Cuddly Teddy Bear",category:"Soft Toys",price:599,old:799,tag:"Bestseller",image:"https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=700&q=85",desc:"A soft and huggable friend for every special occasion."},
+      {id:2,name:"Premium Gift Hamper",category:"Gift Hampers",price:999,old:1299,tag:"Popular",image:"https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=85",desc:"A thoughtfully arranged hamper for someone you love."},
+      {id:3,name:"Elegant Mini Handbag",category:"Handbags & Wallets",price:899,old:1199,tag:"New",image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85",desc:"A stylish everyday accessory with a timeless look."},
+      {id:4,name:"Birthday Surprise Box",category:"Birthday Gifts",price:749,old:999,tag:"Save 25%",image:"https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=700&q=85",desc:"A beautiful surprise box to make birthdays memorable."},
+      {id:5,name:"Charming Bracelet",category:"Fancy Accessories",price:349,old:499,tag:"Trending",image:"https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=85",desc:"A delicate accessory to add a little sparkle to the day."},
+      {id:6,name:"Cute Mini Backpack",category:"Handbags & Wallets",price:699,old:899,tag:"Popular",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=85",desc:"A cute and practical pick for everyday adventures."},
+      {id:7,name:"Decorative Gift Box",category:"Gift Hampers",price:299,old:399,tag:"Gift Pick",image:"https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=85",desc:"A pretty gift box for your thoughtful little surprises."},
+      {id:8,name:"Fashion Accessories Set",category:"Fancy Accessories",price:499,old:649,tag:"Bestseller",image:"https://images.unsplash.com/photo-1635767798638-3665a7b1b6b5?auto=format&fit=crop&w=700&q=85",desc:"A coordinated set that makes gifting effortless."},
+      {id:9,name:"Flower Bouquet",category:"Birthday Gifts",price:549,old:699,tag:"Lovely Pick",image:"https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85",desc:"A colourful bouquet to brighten someone's day."},
+      {id:10,name:"Personalized Photo Frame",category:"Personalized Gifts",price:399,old:549,tag:"Personalise",image:"https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=85",desc:"Keep a favourite memory close with a thoughtful frame."}
+    ];
+    let currentFilter="All",wishlist=new Set(),cart=0;
+    const rupees=n=>"₹"+n.toLocaleString("en-IN");
+    function renderProducts(){
+      const query=(document.getElementById("searchInput")?.value||"").toLowerCase();
+      const filtered=products.filter(p=>(currentFilter==="All"||p.category===currentFilter|| (currentFilter==="Accessories"&&p.category==="Fancy Accessories"))&&(p.name.toLowerCase().includes(query)||p.category.toLowerCase().includes(query)));
+      document.getElementById("productGrid").innerHTML=filtered.map(p=>`
+        <article class="product-card">
+          <div class="product-image"><img src="${p.image}" alt="${p.name}" loading="lazy"><span class="badge">${p.tag}</span><button class="wish ${wishlist.has(p.id)?"active":""}" onclick="toggleWish(${p.id})" aria-label="Add to wishlist"><i class="fa-${wishlist.has(p.id)?"solid":"regular"} fa-heart"></i></button></div>
+          <div class="product-info"><small>${p.category}</small><h3>${p.name}</h3><div><span class="price">${rupees(p.price)}</span><span class="old-price">${rupees(p.old)}</span></div>
+          <div class="product-actions"><button class="details-btn" onclick="showDetails(${p.id})">View Details</button><button class="order-btn" onclick="orderProduct(${p.id})"><i class="fa-brands fa-whatsapp"></i> Order</button></div></div>
+        </article>`).join("")||'<p style="grid-column:1/-1;text-align:center;color:#8c8098;padding:35px">No products found. Try another search.</p>';
+    }
+    function setFilter(filter){
+      currentFilter=filter;
+      document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.textContent.trim()===(filter==="All"?"All Products":filter==="Fancy Accessories"?"Accessories":filter)));
+      renderProducts();
+    }
+    function toggleWish(id){wishlist.has(id)?wishlist.delete(id):wishlist.add(id);document.getElementById("wishCount").textContent=wishlist.size;renderProducts();showToast(wishlist.has(id)?"Added to your wishlist":"Removed from wishlist");}
+    function showDetails(id){
+      const p=products.find(x=>x.id===id);
+      document.getElementById("modalContent").innerHTML=`<button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button><img src="${p.image}" alt="${p.name}"><div><small style="color:#a08da9;font-weight:800">${p.category}</small><h3>${p.name}</h3><div class="price">${rupees(p.price)} <span class="old-price">${rupees(p.old)}</span></div><p>${p.desc}</p><button class="btn btn-primary" onclick="orderProduct(${p.id})"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</button></div>`;
+      document.getElementById("productModal").classList.add("show");
+    }
+    function closeModal(){document.getElementById("productModal").classList.remove("show")}
+    function orderProduct(id){
+      const p=products.find(x=>x.id===id);cart++;document.getElementById("cartCount").textContent=cart;
+      const msg=`Hi Giftoria! I'm interested in ordering:\nProduct: ${p.name}\nPrice: ${rupees(p.price)}\nPlease share more details.`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
+    }
+    function sendContact(e){
+      e.preventDefault();
+      const name=document.getElementById("customerName").value;
+      const phone=document.getElementById("customerPhone").value;
+      const message=document.getElementById("customerMessage").value;
+      const text=`Hi Giftoria!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AMessage: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`,"_blank");
+    }
+    let toastTimer;
+    function showToast(message){const t=document.getElementById("toast");t.textContent=message;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2400)}
+    document.getElementById("mobileToggle").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));
+    document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+    renderProducts();
+  </script>
+</body>
+</html>
